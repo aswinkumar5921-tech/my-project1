@@ -1,0 +1,16 @@
+// backend/booking-service/package.json
+{
+  "name": "booking-service",
+  "version": "1.0.0",
+  "description": "SkyLink Booking Service",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.3",
+    "cors": "^2.8.5"
+  }
+}

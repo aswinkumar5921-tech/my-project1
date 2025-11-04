@@ -1,0 +1,19 @@
+{
+  "name": "skylink-airline-system",
+  "version": "1.0.0",
+  "description": "Next-Generation Airline Booking System",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:gateway\" \"npm run dev:auth\" \"npm run dev:booking\" \"npm run dev:inventory\" \"npm run dev:payment\" \"npm run dev:notification\" \"npm run dev:recommendation\"",
+    "dev:gateway": "cd backend/api-gateway && npm run dev",
+    "dev:auth": "cd backend/auth-service && npm run dev",
+    "dev:booking": "cd backend/booking-service && npm run dev",
+    "dev:inventory": "cd backend/inventory-service && npm run dev",
+    "dev:payment": "cd backend/payment-service && npm run dev",
+    "dev:notification": "cd backend/notification-service && npm run dev",
+    "dev:recommendation": "cd backend/recommendation-service && npm run dev",
+    "install:all": "npm install && cd backend/api-gateway && npm install && cd ../auth-service && npm install && cd ../booking-service && npm install && cd ../inventory-service && npm install && cd ../payment-service && npm install && cd ../notification-service && npm install && cd ../recommendation-service && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}

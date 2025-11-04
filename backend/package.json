@@ -1,0 +1,18 @@
+{
+  "name": "skylink-backend",
+  "version": "1.0.0",
+  "description": "Skylink Airlines Backend Services",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:*\"",
+    "dev:gateway": "cd api-gateway && npm run dev",
+    "dev:auth": "cd auth-service && npm run dev",
+    "dev:inventory": "cd inventory-service && npm run dev",
+    "dev:booking": "cd booking-service && npm run dev",
+    "dev:payment": "cd payment-service && npm run dev",
+    "dev:checkin": "cd checkin-service && npm run dev",
+    "install:all": "cd api-gateway && npm install && cd ../auth-service && npm install && cd ../inventory-service && npm install && cd ../booking-service && npm install && cd ../payment-service && npm install && cd ../checkin-service && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
